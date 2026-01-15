@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batch Unfollower</title>
+    <link rel="stylesheet" href="popup.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="title-area">
+                <h1>Auto Unfollower</h1>
+                <span id="statusBadge" class="badge badge-idle">Idle</span>
+            </div>
+            <div class="subtitle">Batch Mode</div>
+        </header>
+
+        <main>
+            <!-- Stats -->
+            <div class="stats-card-main">
+                <div class="stat-row">
+                    <span>Selected</span>
+                    <strong id="queueCount">0</strong>
+                </div>
+                <div class="stat-row">
+                    <span>Unfollowed</span>
+                    <strong id="unfollowedCount">0</strong>
+                </div>
+            </div>
+
+            <!-- Steps UI -->
+            <div class="controls-area">
+                
+                <!-- Input for Batch Size -->
+                <div class="input-group" id="inputGroup">
+                    <label for="batchSizeInput">Select Count:</label>
+                    <input type="number" id="batchSizeInput" value="50" min="1" max="500">
+                </div>
+
+                <!-- Step 1: Scan -->
+                <button id="scanBtn" class="btn btn-primary">
+                    1. Select People
+                </button>
+
+                <!-- Step 2: Confirm (Hidden initially) -->
+                <button id="confirmBtn" class="btn btn-success" style="display: none;">
+                    2. Unfollow Selected
+                </button>
+                
+                <button id="stopBtn" class="btn btn-danger" disabled>
+                    Stop / Reset
+                </button>
+            </div>
+
+            <!-- Logs -->
+            <div class="logs-container">
+                <div class="logs-header">Logs</div>
+                <div id="logsArea" class="logs-scroll">
+                    <div class="log-item">Ready. Set count and click Select.</div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <script src="popup.js"></script>
+</body>
+</html>
