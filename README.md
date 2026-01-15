@@ -1,6 +1,6 @@
-# FB Auto Unfollower
+# Auto-fb-Unfollower Chrome Extension
 
-A Chrome extension that helps you automatically unfollow pages and people on Facebook in batch mode.
+A Chrome extension that helps you automatically unfollow pages and people on Facebook in batch mode with a clean, modern interface.
 
 ## Features
 
